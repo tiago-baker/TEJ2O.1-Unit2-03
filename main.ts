@@ -13,4 +13,15 @@
   basic.clearScreen()
 
   // perimeter 
-  basic.showString('The perimeter would be') 2(5 +3)
+  basic.showString('The perimeter would be: 2(5 + 3) = ' + (2*(5 +3)).toString())
+  basic.showString('cm.')
+  basic.showIcon(IconNames.Happy)
+  basic.pause(100)
+  basic.clearScreen()
+
+  // area
+  basic.showString('The area would be: 5 x 3 = ' + (5 * 3).toString())
+  basic.showString('cm^2.')
+  basic.showIcon(IconNames.Happy)
+  basic.pause(100)
+  basic.clearScreen()
